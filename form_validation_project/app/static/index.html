@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Formulaire de contact</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<main>
+  <h1>Formulaire de contact</h1>
+  <p class="intro">Les champs marqués d'un astérisque (*) sont obligatoires.</p>
+  <form id="contact-form" action="/contact" method="post" novalidate>
+    <div class="ligne">
+      <div class="champ">
+        <label for="first_name">Prénom (First Name) *</label>
+        <input id="first_name" name="first_name" type="text" autocomplete="off">
+        <p class="erreur" id="error-first_name" role="alert"></p>
+      </div>
+      <div class="champ">
+        <label for="last_name">Nom (Last Name) *</label>
+        <input id="last_name" name="last_name" type="text" autocomplete="off">
+        <p class="erreur" id="error-last_name" role="alert"></p>
+      </div>
+    </div>
+    <div class="ligne">
+      <div class="champ">
+        <label for="email">Email *</label>
+        <input id="email" name="email" type="email" autocomplete="off">
+        <p class="erreur" id="error-email" role="alert"></p>
+      </div>
+      <div class="champ">
+        <label for="confirm_email">Confirmation de l'email *</label>
+        <input id="confirm_email" name="confirm_email" type="email" autocomplete="off">
+        <p class="erreur" id="error-confirm_email" role="alert"></p>
+      </div>
+    </div>
+    <div class="ligne">
+      <div class="champ">
+        <label for="website">Site web (facultatif)</label>
+        <input id="website" name="website" type="url" autocomplete="off">
+        <p class="erreur" id="error-website" role="alert"></p>
+      </div>
+      <div class="champ">
+        <label for="subject">Sujet (Subject) *</label>
+        <input id="subject" name="subject" type="text" autocomplete="off">
+        <p class="erreur" id="error-subject" role="alert"></p>
+      </div>
+    </div>
+    <div class="champ">
+      <label for="message">Message *</label>
+      <textarea id="message" name="message" rows="5"></textarea>
+      <p class="erreur" id="error-message" role="alert"></p>
+    </div>
+    <div class="actions">
+      <button id="submit-btn" type="submit">Envoyer</button>
+      <button id="reset-btn" type="reset">Réinitialiser</button>
+    </div>
+  </form>
+</main>
+<script src="/static/validation.js"></script>
+</body>
+</html>
